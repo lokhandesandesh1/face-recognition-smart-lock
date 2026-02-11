@@ -1,0 +1,21 @@
+# Ignore captured face images
+database/*.jpg
+database/*.jpeg
+database/*.png
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
